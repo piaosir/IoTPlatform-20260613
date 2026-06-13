@@ -1,0 +1,196 @@
+:root {
+  --el-color-primary: #2563eb;
+  --el-color-primary-light-3: #5b8bf0;
+  --el-color-primary-light-5: #8fb0f5;
+  --el-color-primary-light-7: #c2d4fa;
+  --el-color-primary-light-8: #dbe6fc;
+  --el-color-primary-light-9: #edf3fe;
+  --el-color-primary-dark-2: #1d4fc4;
+
+  --app-bg: #f5f7fb;
+  --card-bg: #ffffff;
+  --border-light: #e9edf4;
+  --text-main: #20293a;
+  --text-secondary: #6b7689;
+  --radius: 10px;
+  --shadow-card: 0 1px 3px rgba(30, 41, 70, 0.05), 0 6px 18px rgba(30, 41, 70, 0.04);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  font-family: 'PingFang SC', 'HarmonyOS Sans SC', 'Microsoft YaHei', 'Segoe UI', sans-serif;
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ===== 管理页通用 ===== */
+.page {
+  padding: 18px 22px 28px;
+}
+
+.page-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.page-title {
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.page-sub {
+  margin-top: 5px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  padding: 18px 20px;
+}
+
+.card + .card {
+  margin-top: 16px;
+}
+
+.card-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.card-title::before {
+  content: '';
+  width: 4px;
+  height: 15px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #2563eb, #4f8df9);
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.toolbar .spacer {
+  flex: 1;
+}
+
+/* 统计小卡片行 */
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.stat-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  padding: 16px 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.stat-card .icon-wrap {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.stat-card .num {
+  font-size: 22px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+.stat-card .label {
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+/* Element Plus 微调 */
+.el-table {
+  --el-table-header-bg-color: #f7f9fc;
+  --el-table-header-text-color: #4a5568;
+  --el-table-border-color: #eef1f6;
+}
+
+.el-table th.el-table__cell {
+  font-weight: 600;
+}
+
+.el-card {
+  border-radius: var(--radius);
+}
+
+.el-dialog {
+  border-radius: 12px;
+}
+
+.el-drawer__header {
+  margin-bottom: 12px;
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+/* 状态点 */
+.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.dot.online { background: #22c55e; box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.15); }
+.dot.offline { background: #94a3b8; box-shadow: 0 0 0 3px rgba(148, 163, 184, 0.15); }
+.dot.alarm { background: #ef4444; box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15); }
+.dot.warn { background: #f59e0b; box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.15); }
+
+/* ===== 大屏地图容器 ===== */
+.screen-map {
+  background: #04101f;
+}
+
+/* 滚动条 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 135, 160, 0.35);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
